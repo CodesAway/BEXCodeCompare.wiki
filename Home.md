@@ -1,10 +1,10 @@
 Welcome to the BEX wiki!
 
-# BEX Code Compare
+# Code Compare
 
-# BEX Code Matching
+# Code Matching
 * [[BEX Matching basics|BEX-Matching-basics]]
 
-# BEX Code Refactoring
+# Code Refactoring
 
-# BEX Eclipse plugin
+# Eclipse plugin
