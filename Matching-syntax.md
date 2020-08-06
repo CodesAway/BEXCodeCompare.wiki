@@ -37,5 +37,10 @@ Matching syntax reference
 
 `:[:]`
 * Escape colon in pattern
-* Usually not needed in typical cases, since unless the `:` is followed by `[` then no escaping is needed
+* Usually not needed in typical cases, unless the `:` is followed by `[`
 * For example, no escaping is needed for the pattern `:[condition] ? :[true] : :[false]
+
+`:[@]`
+* Escape at symbol in pattern
+* Usually not needed in typical cases, unless the `@` is followed by `--`
+* For example, no escaping is needed for the pattern `:[email]@:[provider].:[domain]`
