@@ -10,7 +10,7 @@ if (value == 1) {
 }
 ```
 
-You'll likely recognize that as an **if** branch. How do you know it's an **if** branch? Well, it has the structure of an if branch
+You'll likely recognize that as an **if** branch. How do you know it's an **if** branch? Well, it has the structure of an if branch.
 
     if (something) { stuff }
 
