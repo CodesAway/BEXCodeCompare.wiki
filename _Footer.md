@@ -1,1 +1,4 @@
-Be Enhanced Code Compare
+BEX - **B**e **E**nhanced **ϽC** Code Compare
+* Code Compare
+* Code Matching
+* Code Refactoring
