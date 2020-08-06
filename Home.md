@@ -5,6 +5,6 @@ Welcome to the BEX wiki!
 # BEX Code Matching
 * [[BEX Matching basics|BEX-Matching-basics]]
 
-# BEX Code Compare Eclipse plugin
+# BEX Eclipse plugin
 
 # BEX Code Refactoring (BECR)
