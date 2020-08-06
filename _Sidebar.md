@@ -1,1 +1,2 @@
-* [[BEX Matching basics|BEX-Matching-basics]]
+* BEX Matching
+  * [[BEX Matching basics|BEX-Matching-basics]]
