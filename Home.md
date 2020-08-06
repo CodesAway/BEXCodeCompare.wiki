@@ -3,7 +3,8 @@ Welcome to the BEX wiki!
 # Code Compare
 
 # Code Matching
-* [[Matching basics]]
+
+To get started, check out the [[Matching basics]]
 
 # Code Refactoring
 
