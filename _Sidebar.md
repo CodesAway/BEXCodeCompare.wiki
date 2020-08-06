@@ -1,5 +1,5 @@
 * Code Compare
 * Matching
-  * [[Matching basics|BEX-Matching-basics]]
+  * [[Matching basics|Matching-basics]]
 * Eclipse plugin
 * Code Refactoring
