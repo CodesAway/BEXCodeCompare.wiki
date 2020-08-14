@@ -1,7 +1,7 @@
 * Code Compare
-* Matching
+* Code Matching
   * [[Matching basics]]
   * [[Matching examples]]
   * [[Matching syntax]]
-* Eclipse plugin
 * Code Refactoring
+* Eclipse plugin
