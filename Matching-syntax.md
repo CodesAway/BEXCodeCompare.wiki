@@ -26,8 +26,8 @@ Matching syntax reference
 
 `:[ group]`
 * **Note**: Has space at beginning
-* One or more whitespace
-* Similar to `\s+` in regex
+* One or more horizonal whitespace (ignoring line terminators)
+* Similar to `\h+` in regex
 
 # Regex
 `@--regex--!`
