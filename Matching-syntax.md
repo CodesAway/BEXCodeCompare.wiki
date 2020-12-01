@@ -24,6 +24,11 @@ Matching syntax reference
 * One or more digits
 * Similar to `\d+` in regex
 
+`:[ group]`
+* **Note**: Has space at beginning
+* One or more whitespace
+* Similar to `\s+` in regex
+
 # Regex
 `@--regex--!`
 * Include the specified regex as part of the pattern
